@@ -2,6 +2,8 @@
 
 Dashboard web que consome a API de sensores embarcados e exibe os dados em cards de resumo, gráficos e uma tabela paginada. Construído com [Vite](https://vitejs.dev/) + TypeScript (vanilla, sem framework de UI).
 
+acesse em: https://embarcados-front-end.vercel.app/
+
 ![status](https://img.shields.io/badge/build-passing-brightgreen)
 
 ## Índice
